@@ -6,8 +6,56 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		182F0DEC2EC87021000422DC /* ExerciseFilters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182F0DE32EC87021000422DC /* ExerciseFilters.swift */; };
+		182F0DEF2EC87021000422DC /* ExerciseTypeCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182F0DDE2EC87021000422DC /* ExerciseTypeCard.swift */; };
+		182F0DF02EC87021000422DC /* ExercisePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182F0DE52EC87021000422DC /* ExercisePickerView.swift */; };
+		182F0DF12EC87021000422DC /* FilterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182F0DDF2EC87021000422DC /* FilterView.swift */; };
+		182F0DF32EC87021000422DC /* EnumMultiPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182F0DE22EC87021000422DC /* EnumMultiPicker.swift */; };
+		182F0DF62EC87021000422DC /* ExerciseInfoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182F0DE42EC87021000422DC /* ExerciseInfoView.swift */; };
+		182F0DF72EC87021000422DC /* FilteredExerciseListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182F0DE62EC87021000422DC /* FilteredExerciseListView.swift */; };
+		182F0DF92EC87107000422DC /* PickerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182F0DF82EC87107000422DC /* PickerModel.swift */; };
+		182F0DFF2EC872DD000422DC /* ExerciseType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182F0DFE2EC872DD000422DC /* ExerciseType.swift */; };
+		182F0E002EC872DD000422DC /* EquipmentType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182F0DFD2EC872DD000422DC /* EquipmentType.swift */; };
+		182F0E032EC8742D000422DC /* Protocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182F0E022EC8742D000422DC /* Protocols.swift */; };
+		182F0E052EC8759B000422DC /* Muscles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182F0E042EC8759B000422DC /* Muscles.swift */; };
+		182F0E0B2EC876DC000422DC /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182F0E0A2EC876DC000422DC /* Extensions.swift */; };
+		182F0E0D2EC8771E000422DC /* PickerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182F0E0C2EC8771E000422DC /* PickerViewModel.swift */; };
+		182F0E0F2EC879FB000422DC /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182F0E0E2EC879FB000422DC /* HistoryView.swift */; };
+		182F0E112EC87A67000422DC /* MuscleRelation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182F0E102EC87A67000422DC /* MuscleRelation.swift */; };
+		182F0E132EC87D55000422DC /* data.json in Resources */ = {isa = PBXBuildFile; fileRef = 182F0E122EC87D55000422DC /* data.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1868675C2EC9CF690095563B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 182F0DBE2EC86FAA000422DC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 182F0DC52EC86FAA000422DC;
+			remoteInfo = ExercisePicker;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		182F0DC62EC86FAA000422DC /* ExercisePicker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ExercisePicker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		182F0DDE2EC87021000422DC /* ExerciseTypeCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseTypeCard.swift; sourceTree = "<group>"; };
+		182F0DDF2EC87021000422DC /* FilterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterView.swift; sourceTree = "<group>"; };
+		182F0DE22EC87021000422DC /* EnumMultiPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnumMultiPicker.swift; sourceTree = "<group>"; };
+		182F0DE32EC87021000422DC /* ExerciseFilters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseFilters.swift; sourceTree = "<group>"; };
+		182F0DE42EC87021000422DC /* ExerciseInfoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseInfoView.swift; sourceTree = "<group>"; };
+		182F0DE52EC87021000422DC /* ExercisePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExercisePickerView.swift; sourceTree = "<group>"; };
+		182F0DE62EC87021000422DC /* FilteredExerciseListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilteredExerciseListView.swift; sourceTree = "<group>"; };
+		182F0DF82EC87107000422DC /* PickerModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PickerModel.swift; sourceTree = "<group>"; };
+		182F0DFD2EC872DD000422DC /* EquipmentType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquipmentType.swift; sourceTree = "<group>"; };
+		182F0DFE2EC872DD000422DC /* ExerciseType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseType.swift; sourceTree = "<group>"; };
+		182F0E022EC8742D000422DC /* Protocols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Protocols.swift; sourceTree = "<group>"; };
+		182F0E042EC8759B000422DC /* Muscles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Muscles.swift; sourceTree = "<group>"; };
+		182F0E0A2EC876DC000422DC /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		182F0E0C2EC8771E000422DC /* PickerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PickerViewModel.swift; sourceTree = "<group>"; };
+		182F0E0E2EC879FB000422DC /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		182F0E102EC87A67000422DC /* MuscleRelation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuscleRelation.swift; sourceTree = "<group>"; };
+		182F0E122EC87D55000422DC /* data.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = data.json; sourceTree = "<group>"; };
+		186867582EC9CF690095563B /* ExercisePickerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ExercisePickerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -16,10 +64,22 @@
 			path = ExercisePicker;
 			sourceTree = "<group>";
 		};
+		186867592EC9CF690095563B /* ExercisePickerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ExercisePickerTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		182F0DC32EC86FAA000422DC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		186867552EC9CF690095563B /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +93,11 @@
 			isa = PBXGroup;
 			children = (
 				182F0DC82EC86FAA000422DC /* ExercisePicker */,
+				182F0DFB2EC8728D000422DC /* PickerViewModel */,
+				182F0DFA2EC8726A000422DC /* Model */,
+				182F0DFC2EC872A8000422DC /* PickerView */,
+				182F0E012EC873CD000422DC /* Components */,
+				186867592EC9CF690095563B /* ExercisePickerTests */,
 				182F0DC72EC86FAA000422DC /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +106,62 @@
 			isa = PBXGroup;
 			children = (
 				182F0DC62EC86FAA000422DC /* ExercisePicker.app */,
+				186867582EC9CF690095563B /* ExercisePickerTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		182F0DE12EC87021000422DC /* Tabs */ = {
+			isa = PBXGroup;
+			children = (
+				182F0DDE2EC87021000422DC /* ExerciseTypeCard.swift */,
+				182F0E0E2EC879FB000422DC /* HistoryView.swift */,
+				182F0DDF2EC87021000422DC /* FilterView.swift */,
+			);
+			path = Tabs;
+			sourceTree = "<group>";
+		};
+		182F0DFA2EC8726A000422DC /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				182F0DF82EC87107000422DC /* PickerModel.swift */,
+				182F0DFD2EC872DD000422DC /* EquipmentType.swift */,
+				182F0E102EC87A67000422DC /* MuscleRelation.swift */,
+				182F0E042EC8759B000422DC /* Muscles.swift */,
+				182F0DFE2EC872DD000422DC /* ExerciseType.swift */,
+				182F0DE32EC87021000422DC /* ExerciseFilters.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		182F0DFB2EC8728D000422DC /* PickerViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				182F0E0C2EC8771E000422DC /* PickerViewModel.swift */,
+			);
+			path = PickerViewModel;
+			sourceTree = "<group>";
+		};
+		182F0DFC2EC872A8000422DC /* PickerView */ = {
+			isa = PBXGroup;
+			children = (
+				182F0DE52EC87021000422DC /* ExercisePickerView.swift */,
+				182F0DE12EC87021000422DC /* Tabs */,
+				182F0DE22EC87021000422DC /* EnumMultiPicker.swift */,
+				182F0DE42EC87021000422DC /* ExerciseInfoView.swift */,
+				182F0DE62EC87021000422DC /* FilteredExerciseListView.swift */,
+			);
+			path = PickerView;
+			sourceTree = "<group>";
+		};
+		182F0E012EC873CD000422DC /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				182F0E0A2EC876DC000422DC /* Extensions.swift */,
+				182F0E022EC8742D000422DC /* Protocols.swift */,
+				182F0E122EC87D55000422DC /* data.json */,
+			);
+			path = Components;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -70,6 +189,29 @@
 			productReference = 182F0DC62EC86FAA000422DC /* ExercisePicker.app */;
 			productType = "com.apple.product-type.application";
 		};
+		186867572EC9CF690095563B /* ExercisePickerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1868675E2EC9CF690095563B /* Build configuration list for PBXNativeTarget "ExercisePickerTests" */;
+			buildPhases = (
+				186867542EC9CF690095563B /* Sources */,
+				186867552EC9CF690095563B /* Frameworks */,
+				186867562EC9CF690095563B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1868675D2EC9CF690095563B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				186867592EC9CF690095563B /* ExercisePickerTests */,
+			);
+			name = ExercisePickerTests;
+			packageProductDependencies = (
+			);
+			productName = ExercisePickerTests;
+			productReference = 186867582EC9CF690095563B /* ExercisePickerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -82,6 +224,10 @@
 				TargetAttributes = {
 					182F0DC52EC86FAA000422DC = {
 						CreatedOnToolsVersion = 26.0;
+					};
+					186867572EC9CF690095563B = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 182F0DC52EC86FAA000422DC;
 					};
 				};
 			};
@@ -100,12 +246,21 @@
 			projectRoot = "";
 			targets = (
 				182F0DC52EC86FAA000422DC /* ExercisePicker */,
+				186867572EC9CF690095563B /* ExercisePickerTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		182F0DC42EC86FAA000422DC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				182F0E132EC87D55000422DC /* data.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		186867562EC9CF690095563B /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -119,10 +274,41 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				182F0DEC2EC87021000422DC /* ExerciseFilters.swift in Sources */,
+				182F0DEF2EC87021000422DC /* ExerciseTypeCard.swift in Sources */,
+				182F0DF02EC87021000422DC /* ExercisePickerView.swift in Sources */,
+				182F0DF12EC87021000422DC /* FilterView.swift in Sources */,
+				182F0E0D2EC8771E000422DC /* PickerViewModel.swift in Sources */,
+				182F0DF32EC87021000422DC /* EnumMultiPicker.swift in Sources */,
+				182F0DF62EC87021000422DC /* ExerciseInfoView.swift in Sources */,
+				182F0DF72EC87021000422DC /* FilteredExerciseListView.swift in Sources */,
+				182F0E052EC8759B000422DC /* Muscles.swift in Sources */,
+				182F0E0B2EC876DC000422DC /* Extensions.swift in Sources */,
+				182F0E0F2EC879FB000422DC /* HistoryView.swift in Sources */,
+				182F0E112EC87A67000422DC /* MuscleRelation.swift in Sources */,
+				182F0DF92EC87107000422DC /* PickerModel.swift in Sources */,
+				182F0E032EC8742D000422DC /* Protocols.swift in Sources */,
+				182F0DFF2EC872DD000422DC /* ExerciseType.swift in Sources */,
+				182F0E002EC872DD000422DC /* EquipmentType.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		186867542EC9CF690095563B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1868675D2EC9CF690095563B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 182F0DC52EC86FAA000422DC /* ExercisePicker */;
+			targetProxy = 1868675C2EC9CF690095563B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		182F0DCF2EC86FAC000422DC /* Debug */ = {
@@ -252,15 +438,18 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 12;
 				DEVELOPMENT_TEAM = JNV6ZS83FF;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Exercise picker";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -269,12 +458,16 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "Sergei-Ruzlev.ExercisePicker";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -284,15 +477,18 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 12;
 				DEVELOPMENT_TEAM = JNV6ZS83FF;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Exercise picker";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -301,12 +497,66 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "Sergei-Ruzlev.ExercisePicker";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		1868675F2EC9CF690095563B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JNV6ZS83FF;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Sergei-Ruzlev.ExercisePickerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ExercisePicker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ExercisePicker";
+			};
+			name = Debug;
+		};
+		186867602EC9CF690095563B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JNV6ZS83FF;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Sergei-Ruzlev.ExercisePickerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ExercisePicker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ExercisePicker";
 			};
 			name = Release;
 		};
@@ -327,6 +577,15 @@
 			buildConfigurations = (
 				182F0DD22EC86FAC000422DC /* Debug */,
 				182F0DD32EC86FAC000422DC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1868675E2EC9CF690095563B /* Build configuration list for PBXNativeTarget "ExercisePickerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1868675F2EC9CF690095563B /* Debug */,
+				186867602EC9CF690095563B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

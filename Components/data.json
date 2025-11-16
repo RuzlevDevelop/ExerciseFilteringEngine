@@ -1,0 +1,382 @@
+[
+  {
+    "id": "e3d6c3d1-7c9e-4a3a-9c6b-111111111111",
+    "createdBy": "system",
+    "shared": true,
+    "name": { "en": "Barbell Back Squat", "ru": "Приседания со штангой на спине" },
+    "exerciseVariations": [
+      {
+        "id": "3a1f1b5f-1111-4b3c-9a11-000000000001",
+        "name": { "en": "High-bar", "ru": "Высокий хват" },
+        "icon": "figure.strengthtraining.traditional",
+        "description": {
+          "en": "Back squat with the bar placed high on the traps.",
+          "ru": "Присед со штангой высоко на трапециях."
+        },
+        "agonistMuscles": ["quadricepsFemoris", "gluteusMaximus"],
+        "synergistMuscle": ["erectorSpinae", "adductorMagnus", "soleus"],
+        "antagonistMuscles": ["iliopsoas", "rectusAbdominis"],
+        "equipment": ["barbell", "plateSet", "bench"],
+        "baseMet": 6.0,
+        "bodyWeightPercentage": 0.9,
+        "videoURL": "",
+        "isTrainerOnly": false,
+        "isUnilateral": false
+      },
+      {
+        "id": "3a1f1b5f-1111-4b3c-9a11-000000000002",
+        "name": { "en": "Low-bar", "ru": "Низкий хват" },
+        "icon": "figure.strengthtraining.traditional",
+        "description": {
+          "en": "Back squat with lower bar position emphasizing hips.",
+          "ru": "Присед с низкой посадкой грифа, акцент на бёдра и таз."
+        },
+        "agonistMuscles": ["gluteusMaximus", "hamstrings", "quadricepsFemoris"],
+        "synergistMuscle": ["erectorSpinae", "adductorMagnus"],
+        "antagonistMuscles": ["iliopsoas"],
+        "equipment": ["barbell", "plateSet"],
+        "baseMet": 6.2,
+        "bodyWeightPercentage": 0.9,
+        "videoURL": "",
+        "isTrainerOnly": false,
+        "isUnilateral": false
+      }
+    ],
+    "mainGroup": ["legs", "glutes"],
+    "typeOfExercise": ["Compound"],
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "b2b7b9a2-2d1c-4c1e-9a6b-222222222222",
+    "createdBy": "system",
+    "shared": true,
+    "name": { "en": "Bench Press", "ru": "Жим лёжа" },
+    "exerciseVariations": [
+      {
+        "id": "b2b7b9a2-0001-4c1e-9a6b-000000000001",
+        "name": { "en": "Flat Barbell", "ru": "Штанга, горизонтальная" },
+        "icon": "rectangle.compress.vertical",
+        "description": {
+          "en": "Classic flat barbell bench press.",
+          "ru": "Классический жим штанги лёжа на горизонтальной скамье."
+        },
+        "agonistMuscles": ["pectoralisMajor"],
+        "synergistMuscle": ["tricepsBrachii", "deltoideusAnterior", "serratusAnterior"],
+        "antagonistMuscles": ["latissimusDorsi", "trapezius"],
+        "equipment": ["barbell", "plateSet", "bench"],
+        "baseMet": 5.0,
+        "bodyWeightPercentage": 0.7,
+        "videoURL": "",
+        "isTrainerOnly": false,
+        "isUnilateral": false
+      },
+      {
+        "id": "b2b7b9a2-0002-4c1e-9a6b-000000000002",
+        "name": { "en": "Incline Dumbbell", "ru": "Гантели, наклон вверх" },
+        "icon": "rectangle.portrait",
+        "description": {
+          "en": "Incline dumbbell press focusing on upper chest.",
+          "ru": "Жим гантелей на наклонной скамье, акцент на верх груди."
+        },
+        "agonistMuscles": ["pectoralisMajor", "deltoideusAnterior"],
+        "synergistMuscle": ["tricepsBrachii", "serratusAnterior"],
+        "antagonistMuscles": ["latissimusDorsi"],
+        "equipment": ["fixedDumbbells", "bench"],
+        "baseMet": 5.2,
+        "bodyWeightPercentage": 0.6,
+        "videoURL": "",
+        "isTrainerOnly": false,
+        "isUnilateral": false
+      }
+    ],
+    "mainGroup": ["chest"],
+    "typeOfExercise": ["Compound"],
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "c4a9d5e7-3f2b-4c3a-8b7c-333333333333",
+    "createdBy": "system",
+    "shared": true,
+    "name": { "en": "Deadlift", "ru": "Становая тяга" },
+    "exerciseVariations": [
+      {
+        "id": "c4a9d5e7-0001-4c3a-8b7c-000000000001",
+        "name": { "en": "Conventional", "ru": "Классическая" },
+        "icon": "arrow.up.and.down.and.arrow.left.and.right",
+        "description": {
+          "en": "Conventional deadlift from the floor.",
+          "ru": "Классическая становая тяга с пола."
+        },
+        "agonistMuscles": ["gluteusMaximus", "hamstrings", "erectorSpinae"],
+        "synergistMuscle": ["quadricepsFemoris", "adductorMagnus", "trapezius"],
+        "antagonistMuscles": ["rectusAbdominis", "iliopsoas"],
+        "equipment": ["barbell", "plateSet"],
+        "baseMet": 6.5,
+        "bodyWeightPercentage": 1.0,
+        "videoURL": "",
+        "isTrainerOnly": false,
+        "isUnilateral": false
+      },
+      {
+        "id": "c4a9d5e7-0002-4c3a-8b7c-000000000002",
+        "name": { "en": "Sumo", "ru": "Сумо" },
+        "icon": "arrow.left.and.right",
+        "description": {
+          "en": "Wide-stance sumo deadlift.",
+          "ru": "Становая тяга сумо с широкой стойкой."
+        },
+        "agonistMuscles": ["gluteusMaximus", "adductorMagnus", "hamstrings"],
+        "synergistMuscle": ["erectorSpinae", "quadricepsFemoris"],
+        "antagonistMuscles": ["rectusAbdominis"],
+        "equipment": ["barbell", "plateSet"],
+        "baseMet": 6.4,
+        "bodyWeightPercentage": 1.0,
+        "videoURL": "",
+        "isTrainerOnly": false,
+        "isUnilateral": false
+      }
+    ],
+    "mainGroup": ["legs", "glutes", "back"],
+    "typeOfExercise": ["Compound"],
+    "difficulty": "Skilled"
+  },
+  {
+    "id": "d5f1a2b3-4c5d-4e6f-8a9b-444444444444",
+    "createdBy": "system",
+    "shared": true,
+    "name": { "en": "Overhead Press", "ru": "Жим стоя" },
+    "exerciseVariations": [
+      {
+        "id": "d5f1a2b3-0001-4e6f-8a9b-000000000001",
+        "name": { "en": "Barbell Strict Press", "ru": "Штанга, строгий" },
+        "icon": "arrow.up",
+        "description": {
+          "en": "Strict standing press without leg drive.",
+          "ru": "Строгий жим стоя без помощи ног."
+        },
+        "agonistMuscles": ["deltoideusAnterior", "deltoideusLateral"],
+        "synergistMuscle": ["tricepsBrachii", "serratusAnterior", "upperBack"],
+        "antagonistMuscles": ["latissimusDorsi", "deltoideusPosterior"],
+        "equipment": ["barbell", "plateSet"],
+        "baseMet": 5.5,
+        "bodyWeightPercentage": 0.6,
+        "videoURL": "",
+        "isTrainerOnly": false,
+        "isUnilateral": false
+      }
+    ],
+    "mainGroup": ["shoulders"],
+    "typeOfExercise": ["Compound"],
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "e6e7f8a9-b0c1-4d2e-9f0a-555555555555",
+    "createdBy": "system",
+    "shared": true,
+    "name": { "en": "Pull-Up", "ru": "Подтягивания" },
+    "exerciseVariations": [
+      {
+        "id": "e6e7f8a9-0001-4d2e-9f0a-000000000001",
+        "name": { "en": "Pronated Grip", "ru": "Прямой хват" },
+        "icon": "figure.pullup",
+        "description": {
+          "en": "Pull-ups with overhand grip.",
+          "ru": "Подтягивания прямым хватом."
+        },
+        "agonistMuscles": ["latissimusDorsi"],
+        "synergistMuscle": ["bicepsBrachii", "teresMajor", "rhomboideusMajor"],
+        "antagonistMuscles": ["pectoralisMajor"],
+        "equipment": ["assistedMachine", "accessory", "weightedBelt"],
+        "baseMet": 7.0,
+        "bodyWeightPercentage": 1.0,
+        "videoURL": "",
+        "isTrainerOnly": false,
+        "isUnilateral": false
+      },
+      {
+        "id": "e6e7f8a9-0002-4d2e-9f0a-000000000002",
+        "name": { "en": "Neutral Grip", "ru": "Нейтральный хват" },
+        "icon": "figure.pullup",
+        "description": {
+          "en": "Neutral grip pull-ups, shoulder-friendly.",
+          "ru": "Подтягивания нейтральным хватом."
+        },
+        "agonistMuscles": ["latissimusDorsi"],
+        "synergistMuscle": ["bicepsBrachii", "brachialis", "rhomboideusMajor"],
+        "antagonistMuscles": ["pectoralisMajor"],
+        "equipment": ["assistedMachine", "accessory"],
+        "baseMet": 6.8,
+        "bodyWeightPercentage": 1.0,
+        "videoURL": "",
+        "isTrainerOnly": false,
+        "isUnilateral": false
+      }
+    ],
+    "mainGroup": ["back"],
+    "typeOfExercise": ["Compound", "Functional"],
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "f7a8b9c0-d1e2-4f3a-9b0c-666666666666",
+    "createdBy": "system",
+    "shared": true,
+    "name": { "en": "Plank", "ru": "Планка" },
+    "exerciseVariations": [
+      {
+        "id": "f7a8b9c0-0001-4f3a-9b0c-000000000001",
+        "name": { "en": "Forearm Plank", "ru": "На предплечьях" },
+        "icon": "figure.plank",
+        "description": {
+          "en": "Static plank on forearms.",
+          "ru": "Статическая планка на предплечьях."
+        },
+        "agonistMuscles": ["transversusAbdominis", "rectusAbdominis"],
+        "synergistMuscle": ["obliquusExternusAbdominis", "obliquusInternusAbdominis", "gluteusMaximus"],
+        "antagonistMuscles": ["erectorSpinae"],
+        "equipment": ["yogaMat", "selfBody"],
+        "baseMet": 3.0,
+        "bodyWeightPercentage": 0.6,
+        "videoURL": "",
+        "isTrainerOnly": false,
+        "isUnilateral": false
+      }
+    ],
+    "mainGroup": ["abs"],
+    "typeOfExercise": ["Isolated", "Balance"],
+    "difficulty": "Basic"
+  },
+  {
+    "id": "0a1b2c3d-4e5f-6789-abcd-777777777777",
+    "createdBy": "system",
+    "shared": true,
+    "name": { "en": "Lateral Raise", "ru": "Махи в стороны" },
+    "exerciseVariations": [
+      {
+        "id": "0a1b2c3d-0001-6789-abcd-000000000001",
+        "name": { "en": "Dumbbell", "ru": "С гантелями" },
+        "icon": "figure.strengthtraining.functional",
+        "description": {
+          "en": "Standing lateral raises with dumbbells.",
+          "ru": "Махи гантелями стоя."
+        },
+        "agonistMuscles": ["deltoideusLateral"],
+        "synergistMuscle": ["supraspinatus", "trapezius"],
+        "antagonistMuscles": ["latissimusDorsi", "pectoralisMajor"],
+        "equipment": ["fixedDumbbells"],
+        "baseMet": 4.0,
+        "bodyWeightPercentage": 0.4,
+        "videoURL": "",
+        "isTrainerOnly": false,
+        "isUnilateral": false
+      }
+    ],
+    "mainGroup": ["shoulders"],
+    "typeOfExercise": ["Isolated"],
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "11121314-1516-1718-191a-888888888888",
+    "createdBy": "system",
+    "shared": true,
+    "name": { "en": "Romanian Deadlift", "ru": "Румынская тяга" },
+    "exerciseVariations": [
+      {
+        "id": "11121314-0001-1718-191a-000000000001",
+        "name": { "en": "Barbell RDL", "ru": "Штанга" },
+        "icon": "figure.strengthtraining.traditional",
+        "description": {
+          "en": "Hip hinge emphasizing hamstrings.",
+          "ru": "Становая на прямых ногах, акцент на бицепс бедра."
+        },
+        "agonistMuscles": ["hamstrings", "gluteusMaximus"],
+        "synergistMuscle": ["erectorSpinae", "adductorMagnus"],
+        "antagonistMuscles": ["iliopsoas"],
+        "equipment": ["barbell", "plateSet"],
+        "baseMet": 5.8,
+        "bodyWeightPercentage": 0.9,
+        "videoURL": "",
+        "isTrainerOnly": false,
+        "isUnilateral": false
+      }
+    ],
+    "mainGroup": ["legs", "glutes"],
+    "typeOfExercise": ["Compound"],
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "1b2c3d4e-5f60-7182-93a4-999999999999",
+    "createdBy": "system",
+    "shared": true,
+    "name": { "en": "Seated Cable Row", "ru": "Тяга сидя в блоке" },
+    "exerciseVariations": [
+      {
+        "id": "1b2c3d4e-0001-7182-93a4-000000000001",
+        "name": { "en": "Neutral Grip", "ru": "Нейтральный хват" },
+        "icon": "arrow.left.arrow.right",
+        "description": {
+          "en": "Seated cable row with neutral handle.",
+          "ru": "Тяга горизонтального блока нейтральной рукоятью."
+        },
+        "agonistMuscles": ["latissimusDorsi", "rhomboideusMajor"],
+        "synergistMuscle": ["bicepsBrachii", "brachialis", "teresMajor"],
+        "antagonistMuscles": ["pectoralisMajor"],
+        "equipment": ["cableMachine", "selectorizedMachine"],
+        "baseMet": 5.0,
+        "bodyWeightPercentage": 0.5,
+        "videoURL": "",
+        "isTrainerOnly": false,
+        "isUnilateral": false
+      }
+    ],
+    "mainGroup": ["back"],
+    "typeOfExercise": ["Compound"],
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "2c3d4e5f-6071-8293-a4b5-aaaaaaaaaaaa",
+    "createdBy": "system",
+    "shared": true,
+    "name": { "en": "Running", "ru": "Бег" },
+    "exerciseVariations": [
+      {
+        "id": "2c3d4e5f-0001-8293-a4b5-000000000001",
+        "name": { "en": "Treadmill Easy", "ru": "Лёгкий бег на дорожке" },
+        "icon": "figure.run",
+        "description": {
+          "en": "Light steady-state run on treadmill.",
+          "ru": "Лёгкий равномерный бег на дорожке."
+        },
+        "agonistMuscles": ["quadricepsFemoris", "gluteusMaximus", "gastrocnemius"],
+        "synergistMuscle": ["hamstrings", "soleus"],
+        "antagonistMuscles": [],
+        "equipment": ["treadmill"],
+        "baseMet": 7.0,
+        "bodyWeightPercentage": 1.0,
+        "videoURL": "",
+        "isTrainerOnly": false,
+        "isUnilateral": false
+      },
+      {
+        "id": "2c3d4e5f-0002-8293-a4b5-000000000002",
+        "name": { "en": "Outdoor Easy", "ru": "Лёгкий бег на улице" },
+        "icon": "figure.run",
+        "description": {
+          "en": "Light steady-state outdoor run.",
+          "ru": "Лёгкий равномерный бег на улице."
+        },
+        "agonistMuscles": ["quadricepsFemoris", "gluteusMaximus", "gastrocnemius"],
+        "synergistMuscle": ["hamstrings", "soleus"],
+        "antagonistMuscles": [],
+        "equipment": ["selfBody"],
+        "baseMet": 7.5,
+        "bodyWeightPercentage": 1.0,
+        "videoURL": "",
+        "isTrainerOnly": false,
+        "isUnilateral": false
+      }
+    ],
+    "mainGroup": ["fullBody", "legs"],
+    "typeOfExercise": ["Cardio", "Dynamic"],
+    "difficulty": "Basic"
+  }
+]
